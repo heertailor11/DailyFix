@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkout | DailyFix</title>
+  <link rel="stylesheet" href="checkout.css" />
+</head>
+<body>
+  <section class="checkout-wrapper">
+
+    <div class="item-box">
+      <img src="" alt="Product Image">
+      <div class="item-info">
+        <h2>Loading...</h2>
+        <p class="price">Price: ₹0</p>
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <h3>Order Summary</h3>
+      <p><span>Subtotal</span><span id="subtotal">₹0</span></p>
+      <p><span>Delivery</span><span>₹16</span></p>
+      <p class="total"><span>Total Payable</span><span id="total">₹0</span></p>
+    </div>
+
+    <form class="pay-form" onsubmit="event.preventDefault(); alert('Payment Successful!');">
+      <fieldset class="pay-method">
+        <legend>Payment Method</legend>
+        <label><input type="radio" name="method" value="card" checked> Credit / Debit Card</label>
+        <label><input type="radio" name="method" value="upi"> UPI</label>
+        <label><input type="radio" name="method" value="cod"> Cash on Delivery</label>
+      </fieldset>
+
+      <div class="payment-fields"></div>
+
+      <button type="submit" class="pay-btn">Pay ₹0</button>
+    </form>
+
+    <a href="product.html" class="back-link">← Back to Store</a>
+  </section>
+
+  <footer class="footer">© 2025 DailyFix. All rights reserved.</footer>
+
+  <script>
+    const product = JSON.parse(localStorage.getItem("cartItem"));
+
+    if (product) {
+      const delivery = 16;
+      const total = product.price + delivery;
+
+      document.querySelector(".item-box img").src = product.image;
+      document.querySelector(".item-info h2").innerText = product.name;
+      document.querySelector(".item-info .price").innerText = `Price: ₹${product.price}`;
+      document.getElementById("subtotal").innerText = `₹${product.price}`;
+      document.getElementById("total").innerText = `₹${total}`;
+      document.querySelector(".pay-btn").innerText = `Pay ₹${total}`;
+    } else {
+      document.querySelector(".item-info h2").innerText = "No product found.";
+    }
+
+    const methodRadios = document.querySelectorAll('input[name="method"]');
+    const paymentFieldsContainer = document.querySelector(".payment-fields");
+
+    const cardFields = `
+      <div class="form-group">
+        <label for="name">Cardholder Name</label>
+        <input id="name" type="text" required>
+      </div>
+      <div class="form-group">
+        <label for="number">Card Number</label>
+        <input id="number" type="text" maxlength="19" placeholder="xxxx xxxx xxxx xxxx" required>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="exp">Expiry (MM/YY)</label>
+          <input id="exp" type="text" maxlength="5" placeholder="07/30" required>
+        </div>
+        <div class="form-group">
+          <label for="cvv">CVV</label>
+          <input id="cvv" type="password" maxlength="4" placeholder="***" required>
+        </div>
+      </div>
+    `;
+
+    const upiField = `
+      <div class="form-group">
+        <label for="upi">UPI ID</label>
+        <input id="upi" type="text" placeholder="yourname@bank" required>
+      </div>
+    `;
+
+    const codNote = `<p style="color:green; font-weight:bold;">You will pay in cash upon delivery.</p>`;
+
+    function renderFields(method) {
+      paymentFieldsContainer.innerHTML = "";
+      if (method === "card") {
+        paymentFieldsContainer.insertAdjacentHTML("beforeend", cardFields);
+      } else if (method === "upi") {
+        paymentFieldsContainer.insertAdjacentHTML("beforeend", upiField);
+      } else if (method === "cod") {
+        paymentFieldsContainer.insertAdjacentHTML("beforeend", codNote);
+      }
+    }
+
+    
+    methodRadios.forEach(radio => {
+      radio.addEventListener("change", () => {
+        renderFields(radio.value);
+      });
+    });
+
+    renderFields("card");
+  </script>
+  
+</body>
+</html>

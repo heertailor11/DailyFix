@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gift Items | DailyFix</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+  <h1>Gift Items</h1>
+  <div class="container">
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/d4/25/43/d4254398629bbba2744108501e50e321.jpg" alt="Customizes Mug">
+      <div class="card-body">
+        <h3>Customizes Mug</h3>
+        <p class="price">₹200</p>
+        <button class="btn"onclick="addToCart('Customizes Mug', 200, 'https://i.pinimg.com/1200x/d4/25/43/d4254398629bbba2744108501e50e321.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/08/8b/9f/088b9f8ed9eb443f4a7568e007608a62.jpg" alt="Photo Frame">
+      <div class="card-body">
+        <h3>Photo Frame</h3>
+        <p class="price">₹100</p>
+        <button class="btn"onclick="addToCart('Photo Frame', 100, 'https://i.pinimg.com/736x/08/8b/9f/088b9f8ed9eb443f4a7568e007608a62.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/d2/40/e3/d240e303b1c018485bc2645131be230d.jpg" alt="Candles">
+      <div class="card-body">
+        <h3>Candle</h3>
+        <p class="price">₹250</p>
+        <button class="btn"onclick="addToCart('Candle', 250, 'https://i.pinimg.com/1200x/d2/40/e3/d240e303b1c018485bc2645131be230d.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/e2/11/9d/e2119d121027339d9e738e0f25ba77ac.jpg" alt="Decorative Lamp">
+      <div class="card-body">
+        <h3>Decorative Lamp</h3>
+        <p class="price">₹200</p>
+        <button class="btn"onclick="addToCart('Decorative Lamp', 200, 'https://i.pinimg.com/1200x/e2/11/9d/e2119d121027339d9e738e0f25ba77ac.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+      <div class="card">
+      <img src="https://i.pinimg.com/736x/72/1b/3d/721b3d715bf5923d410f0d65a9f6d02e.jpg" alt="Keychain">
+      <div class="card-body">
+        <h3>Keychain</h3>
+        <p class="price">₹100</p>
+        <button class="btn"onclick="addToCart('Keychain', 100, 'https://i.pinimg.com/736x/72/1b/3d/721b3d715bf5923d410f0d65a9f6d02e.jpg')">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="card">
+      <img src="https://i.pinimg.com/736x/14/45/83/1445837348898d245a4d358fccce77bc.jpg" alt="Mirror">
+      <div class="card-body">
+        <h3>Mirror</h3>
+        <p class="price">₹100</p>
+        <button class="btn"onclick="addToCart('Mirror', 100, 'https://i.pinimg.com/736x/14/45/83/1445837348898d245a4d358fccce77bc.jpg')">Add to Cart</button>
+      </div>
+  </div>
+
+  
+    </div>
+    <div class="return">
+    <button><a href="product.html">Product</a></button>
+    <button><a href="homepage.html">Home</a></button>
+    </div>
+
+  <footer class="footer">
+  <p>© 2025 DailyFix. All rights reserved.</p>
+  </footer>
+
+    <script>
+    function addToCart(name, price, image) {
+      const product = { name: name, price: price, image: image };
+      localStorage.setItem("cartItem", JSON.stringify(product));
+      window.location.href = "addtocard.html";
+    }
+</script>
+</body>
+</html>

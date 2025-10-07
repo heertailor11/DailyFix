@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | DailyFix</title>
+  <link rel="stylesheet" href="logincss.css">
+  <script>
+  function validate(form) {
+    const username = form.username.value.trim();
+    const password = form.password.value.trim();
+
+    const emailRegex = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.com$/;
+
+    if (!emailRegex.test(username)) {
+      alert("Please enter a valid email");
+      form.username.focus();
+      return false;
+    }
+
+    const passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$/;
+
+    if (!passwordRegex.test(password)) {
+      alert("Password must be at least 6 characters long and include at least one letter and one number.");
+      form.password.focus();
+      return false;
+    }
+
+    return true;
+  }
+</script>
+
+</head>
+<body>
+
+  <div class="container">
+    <div class="left-panel">
+      <h1>Welcome to <span>DailyFix</span></h1>
+      <p>Find your daily essentials, delivered with care and style.</p>
+    </div>
+
+    <div class="right-panel">
+      <form action="/login" method="post" class="login-form" onsubmit="return validate(this)">
+        <h2>Login</h2>
+
+        <label for="username">Email or Username:</label>
+        <input type="text" id="username" name="username" required />
+
+        <label for="password">Password:</label><a href="homepage.html"></a>
+        <input type="password" id="password" name="password" required />
+
+        <button type="submit" id="login">Login</button>
+
+        <p><a href="forget.html">Forgot Password?</a></p>
+        <p>New to DailyFix? <a href="sign.html">Create an account</a></p>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stationary | DailyFix</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+  <h1>Stationary Items</h1>
+
+    <div class="container">
+
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71N+IAoXBXL.jpg" alt="Pen Set">
+        <div class="card-body">
+          <h3>Pen Set (5 pcs)</h3>
+          <p class="price">₹99</p>
+          <button class="btn"onclick="addToCart('Pen Set (5 pcs)', 99, 'https://m.media-amazon.com/images/I/71N+IAoXBXL.jpg')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://c4.staticsfly.com/asset/fetch/cs/NOTEBOOK_RULED_1_PKT-D4892213_FRONT/thumbnail.preview/v1" alt="Notebook">
+        <div class="card-body">
+          <h3>Spiral Notebook</h3>
+          <p class="price">₹75</p>
+          <button class="btn" onclick="addToCart('Spiral Notebook', 75, 'https://c4.staticsfly.com/asset/fetch/cs/NOTEBOOK_RULED_1_PKT-D4892213_FRONT/thumbnail.preview/v1')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://img.ltwebstatic.com/images3_spmp/2023/06/24/1687609917393362074b6eb116c656caaed4af5f8a_thumbnail_900x.jpg" alt="Sticky Notes">
+        <div class="card-body">
+          <h3>Sticky Notes (Pack)</h3>
+          <p class="price">₹45</p>
+          <button class="btn" onclick="addToCart('Sticky Notes(Pack)', 45, 'https://img.ltwebstatic.com/images3_spmp/2023/06/24/1687609917393362074b6eb116c656caaed4af5f8a_thumbnail_900x.jpg')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/617E3lYGu6L._SL1000_.jpg" alt="Highlighters">
+        <div class="card-body">
+          <h3>Color Highlighters</h3>
+          <p class="price">₹120</p>
+          <button class="btn" onclick="addToCart('Color Highlighters',120, 'https://m.media-amazon.com/images/I/617E3lYGu6L._SL1000_.jpg')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="C:\Users\Heer Tailor\Downloads\WhatsApp Image 2025-07-08 at 9.37.58 PM.jpeg" alt="File Folder">
+        <div class="card-body">
+          <h3>File Folder</h3>
+          <p class="price">₹60</p>
+          <button class="btn" onclick="addToCart('File Folder',60, 'C:\Users\Heer Tailor\Downloads\WhatsApp Image 2025-07-08 at 9.37.58 PM.jpeg')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="C:\Users\Heer Tailor\Downloads\WhatsApp Image 2025-07-08 at 9.37.58 PM (1).jpeg" alt="Staples">
+        <div class="card-body">
+          <h3>Staples</h3>
+          <p class="price">₹35</p>
+           <button class="btn" onclick="addToCart('Staples',35, 'C:\Users\Heer Tailor\Downloads\WhatsApp Image 2025-07-08 at 9.37.58 PM (1).jpeg')">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+    <div class="return">
+    <button><a href="product.html">Product</a></button>
+    <button><a href="homepage.html">Home</a></button>
+    </div>
+ 
+
+  <footer class="footer">
+  <p>© 2025 DailyFix. All rights reserved.</p>
+  </footer>
+
+   <script>
+    function addToCart(name, price, image) {
+      const product = { name: name, price: price, image: image };
+      localStorage.setItem("cartItem", JSON.stringify(product));
+      window.location.href = "addtocard.html";
+    }
+  </script>
+
+</body>
+</html>
+

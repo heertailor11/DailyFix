@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DailyFix - Create Account</title>
+  <link rel="stylesheet" href="sign.css">
+  <script>
+function validate(form) {
+  const username = form.username.value.trim();
+  const phone = form.phone.value.trim();
+  const password = form.password.value;
+  const gender = form.gender.value;
+
+  const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-z]+\.[a-z]{2,}$/;
+  if (!emailPattern.test(username)) {
+    alert("Please enter a valid email address");
+    form.username.focus();
+    return false;
+  }
+
+
+  if (!gender) {
+    alert("Please select your gender.");
+    return false;
+  }
+
+  const phonePattern = /^\d{10}$/;
+  if (!phonePattern.test(phone)) {
+    alert("Phone number must be exactly 10 digits.");
+    form.phone.focus();
+    return false;
+  }
+
+  const passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$/;
+
+    if (!passwordRegex.test(password)) {
+      alert("Password must be at least 6 characters long and include at least one letter and one number.");
+      form.password.focus();
+      return false;
+    }
+  return true;
+}
+</script>
+
+</head>
+<body>
+
+  <div class="wrapper">
+    
+    <div class="left">
+      <h1>Welcome to DailyFix</h1>
+      <h3>Create your account<br>and start smart-shopping today!</h3>
+    </div>
+    
+    <div class="right">
+      <h2>Sign Up</h2>
+      <form action="sign.php" method="POST" class="sign-form" onsubmit="return validate(this)">
+        
+        <label>Email/Username</label>
+        <input type="text" name="username" required>
+        
+       <label for="gender">Gender:</label>
+       <div class="radio-row">
+          <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="other"> Other</label>
+      </div>
+        <label>Address</label>
+        <textarea name="address" rows="3"></textarea>
+        
+        <label>Phone</label>
+        <input type="text" name="phone">
+        
+        <label>Password</label>
+        <input type="password" name="password" required>
+        
+        <button class="submit-btn" type="submit">Create Account</a></button><a href="homepage.html"></a>
+        
+        <div class="divider">OR</div>
+        
+        <button type="button" class="google-btn">
+          <img src="https://freepngimg.com/thumb/google/153886-logo-google-hq-image-free.png" alt="Google">
+          Continue with Google
+        </button>
+      </form>
+    </div>
+    
+  </div>
+
+</body>
+</html>

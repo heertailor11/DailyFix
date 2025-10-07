@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jewellery Items | DailyFix</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+  <h1>Jewellery Items</h1>
+  
+  <div class="container">
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/17/bc/5c/17bc5c2652efd9c37c1e6fe1e2356759.jpg" alt="Gold Plated Necklace">
+      <div class="card-body">
+        <h3>Gold Plated Necklace</h3>
+        <p class="price">₹250</p>
+        <button class="btn"onclick="addToCart('Gold Plated Necklace', 250, 'https://i.pinimg.com/736x/17/bc/5c/17bc5c2652efd9c37c1e6fe1e2356759.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/originals/78/ac/fd/78acfd895c0fa1d3c7ea9b5676df4bed.jpg" alt="Jhumka Earrings">
+      <div class="card-body">
+        <h3>Jhumka Earrings</h3>
+        <p class="price">₹200</p>
+        <button class="btn"onclick="addToCart('Jhumka Earrings', 200, 'https://i.pinimg.com/originals/78/ac/fd/78acfd895c0fa1d3c7ea9b5676df4bed.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/47/fe/c1/47fec16be2e4c9f99f3ad9cd015d1fd6.jpg" alt="Anklet Pair">
+      <div class="card-body">
+        <h3>Anklet Pair</h3>
+        <p class="price">₹100</p>
+        <button class="btn"onclick="addToCart('Anklet Pair', 100, 'https://i.pinimg.com/1200x/47/fe/c1/47fec16be2e4c9f99f3ad9cd015d1fd6.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/6d/2e/da/6d2edad8c93da2e6fe8972e56ba83c1d.jpg" alt="Makeup Brush Set">
+      <div class="card-body">
+        <h3>Makeup Brush Set</h3>
+        <p class="price">₹250</p>
+        <button class="btn"onclick="addToCart('Makeup Brush Set', 250, 'https://i.pinimg.com/1200x/6d/2e/da/6d2edad8c93da2e6fe8972e56ba83c1d.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/originals/16/5d/72/165d728e5334b0b714b857d4c05e1c94.jpg" alt="Rings">
+      <div class="card-body">
+        <h3>Rings</h3>
+        <p class="price">₹150</p>
+        <button class="btn"onclick="addToCart('Rings', 150, 'https://i.pinimg.com/originals/16/5d/72/165d728e5334b0b714b857d4c05e1c94.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+      <div class="card">
+      <img src="https://i.pinimg.com/1200x/d6/63/04/d663047b9790022649fb5de90c3930cc.jpg" alt="Bracelets">
+      <div class="card-body">
+        <h3>Bracelets</h3>
+        <p class="price">₹100</p>
+        <button class="btn"onclick="addToCart('Bracelets', 100, 'https://i.pinimg.com/1200x/d6/63/04/d663047b9790022649fb5de90c3930cc.jpg')">Add to Cart</button>
+      </div>
+      </div>
+
+  </div>
+
+  
+    </div>
+    <div class="return">
+    <button><a href="product.html">Product</a></button>
+    <button><a href="homepage.html">Home</a></button>
+    </div>
+  
+  <footer class="footer">
+  <p>© 2025 DailyFix. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function addToCart(name, price, image) {
+      const product = { name: name, price: price, image: image };
+      localStorage.setItem("cartItem", JSON.stringify(product));
+      window.location.href = "addtocard.html";
+    }
+  </script>
+
+</body>
+</html>

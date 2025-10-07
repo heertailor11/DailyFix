@@ -1,0 +1,127 @@
+body{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  background:linear-gradient(135deg,#f8f4ef 0%,#efe4d4 100%);
+  color:#4b2e2e;
+  text-align:center;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.checkout-wrapper{
+  width:min(480px,90%);
+  margin:0 auto 60px;
+  display:flex;
+  flex-direction:column;
+  gap:24px;                
+}
+
+
+.item-box{
+  background:#fff;
+  border:1px solid #cdbbae;
+  border-radius:16px;
+  box-shadow:0 4px 10px rgba(0,0,0,.08);
+  display:flex;
+  gap:18px;
+  padding:18px;
+  align-items:center;
+}
+.item-box img{
+  width:80px;
+  height:80px;
+  object-fit:cover;
+  border-radius:10px;
+}
+.item-info h2{
+    font-size:1.1rem;
+    margin-bottom:6px;
+    color:#3e2d25;
+}
+.price{
+    font-weight:600;
+}
+
+
+.summary-box{
+  background:#fff;
+  border:1px solid #cdbbae;
+  border-radius:16px;
+  box-shadow:0 4px 10px rgba(0,0,0,.08);
+  padding:20px 24px;
+  text-align:left;
+}
+.summary-box h3{font-size:1.1rem;margin-bottom:14px;color:#3e2d25;}
+.summary-box p{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:8px;
+  font-size:.95rem;
+}
+.summary-box .total{
+  font-weight:600;
+  border-top:1px solid #e7d8c6;
+  padding-top:8px;
+}
+
+
+.pay-form{
+  background:#fff;
+  border:1px solid #cdbbae;
+  border-radius:16px;
+  box-shadow:0 4px 10px rgba(0,0,0,.08);
+  padding:24px;
+  text-align:left;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.pay-method{
+  border:none;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.pay-method legend{font-weight:600;margin-bottom:6px;}
+
+.form-group{display:flex;flex-direction:column;gap:4px;}
+.form-row{display:flex;gap:20px;}
+
+input[type="text"],
+input[type="password"]{
+  padding:10px 12px;
+  border:1px solid #cdbbae;
+  border-radius:8px;
+  font-size:14px;
+}
+
+.pay-btn{
+  margin-top:6px;
+  padding:12px 0;
+  font-size:16px;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  background:linear-gradient(90deg,#7b4c3a 0%,#a9825a 100%);
+  transition:opacity .25s;
+}
+.pay-btn:hover{opacity:.9;}
+
+.back-link{
+  margin-top:18px;
+  color:#7b4c3a;
+  text-decoration:none;
+  font-size:.95rem;
+}
+.back-link:hover{opacity:.8;}
+
+
+.footer{
+  background:#7b4c3a;
+  color:#fff;
+  font-size:16px;
+  padding:20px 0;
+}
+
+

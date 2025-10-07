@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DailyFix | Home</title>
+  <link rel="stylesheet" href="homepage.css">
+  <script>
+    let index = 0;
+
+    
+    function showSlide(index) {
+      const slides = document.querySelector('.hero-images');
+      slides.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    function nextImage() {
+      const totalSlides = document.querySelectorAll('.hero-images img').length;
+      index = (index + 1) % totalSlides;
+      showSlide(index);
+    }
+
+    function prevImage() {
+      const totalSlides = document.querySelectorAll('.hero-images img').length;
+      index = (index - 1 + totalSlides) % totalSlides;
+      showSlide(index);
+    }
+
+    window.onload = () => {
+      showSlide(index);
+    };
+  </script>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="C:\Users\Heer Tailor\Downloads\WhatsApp Image 2025-07-14 at 8.29.18 AM.jpeg" alt="Logo"></div>
+  <nav>
+    <button><a href="login.html">Login</a></button>
+    <button><a href="sign.html">Sign Up</a></button>
+    <button><a href="Aboutus.html">About Us</a></button>
+    <button><a href="feedback.html">Feedback</a></button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Daily Essentials, Delivered with Care</h1>
+    <p>  Discover a curated collection of everyday essentials — from stationery and home goods to gifts and gadgets. At DailyFix, we bring beauty and function together in every product. Shop small. Shop smart.</p>
+    <button onclick="location.href='product.html'">Explore Products</button>
+  </div>
+
+  <div class="slider-container">
+    <div class="hero-images">
+      <img src="https://m.media-amazon.com/images/I/71N+IAoXBXL.jpg" alt="Product 1">
+      <img src="https://i.pinimg.com/1200x/d6/63/04/d663047b9790022649fb5de90c3930cc.jpg" alt="Product 2">
+      <img src="https://i.pinimg.com/736x/08/8b/9f/088b9f8ed9eb443f4a7568e007608a62.jpg" alt="Product 3">
+    </div>
+    <button class="arrow left" onclick="prevImage()">❮</button>
+    <button class="arrow right" onclick="nextImage()">❯</button>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2025 DailyFix. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

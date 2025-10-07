@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Items | DailyFix</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+  <h1>Game Items</h1>
+  <div class="container">
+
+    <div class="card">
+      <img src="https://goodstock.photos/wp-content/uploads/close-up-chess-board.jpg" alt="Chess">
+      <div class="card-body">
+        <h3>Chess</h3>
+        <p class="price">₹200</p>
+        <button class="btn"onclick="addToCart('Chess', 200, 'https://goodstock.photos/wp-content/uploads/close-up-chess-board.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.V79eQvr_MSE25J0LvN0gtAHaHa?pid=Api&P=0&h=220" alt="Sudoku">
+      <div class="card-body">
+        <h3>Sudoku</h3>
+        <p class="price">₹100</p>
+        <button class="btn"onclick="addToCart('Sudoku', 100, 'https://tse2.mm.bing.net/th/id/OIP.V79eQvr_MSE25J0LvN0gtAHaHa?pid=Api&P=0&h=220')">Add to Cart</button>
+      </div>
+
+    </div>
+
+    <div class="card">
+      <img src="https://s7.orientaltrading.com/is/image/OrientalTrading/14245924?$PDP_VIEWER_IMAGE$" alt="UNO card">
+      <div class="card-body">
+        <h3>UNO</h3>
+        <p class="price">₹250</p>
+        <button class="btn"onclick="addToCart('UNO', 250, 'https://s7.orientaltrading.com/is/image/OrientalTrading/14245924?$PDP_VIEWER_IMAGE$')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.WiOA-RwevxcbWoGp7p146wHaHa?pid=Api&P=0&h=220" alt="Carrom Board">
+      <div class="card-body">
+        <h3>Carrom board</h3>
+        <p class="price">₹200</p>
+        <button class="btn"onclick="addToCart('Carrom board', 200, 'https://tse1.mm.bing.net/th/id/OIP.WiOA-RwevxcbWoGp7p146wHaHa?pid=Api&P=0&h=220')">Add to Cart</button>
+      </div>
+    </div>
+
+      <div class="card">
+      <img src="C:\Users\Heer Tailor\Downloads\6dcc4e24-9699-40e1-b744-7197c5380ccd.jpg" alt="Jenga">
+      <div class="card-body">
+        <h3>Jenga</h3>
+        <p class="price">₹400</p>
+        <button class="btn"onclick="addToCart('Jenga', 400, 'C:\Users\Heer Tailor\Downloads\6dcc4e24-9699-40e1-b744-7197c5380ccd.jpg')">Add to Cart</button>
+      </div>
+      </div>
+  </div>
+
+  
+    </div>
+    <div class="return">
+    <button><a href="product.html">Product</a></button>
+    <button><a href="homepage.html">Home</a></button>
+    </div>
+
+  <footer class="footer">
+  <p>© 2025 DailyFix. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function addToCart(name, price, image) {
+      const product = { name: name, price: price, image: image };
+      localStorage.setItem("cartItem", JSON.stringify(product));
+      window.location.href = "addtocard.html";
+    }
+  </script>
+
+</body>
+</html>

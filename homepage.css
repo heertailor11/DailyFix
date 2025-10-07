@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+  background: linear-gradient(to right, #f8f4ef, #efe4d4);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  color: #4b2e2e;
+}
+
+header {
+  width: 100%;
+  padding: 14px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #7b4c3a 0%, #a9825a 100%);
+  color: #fff;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+nav {
+  display: flex;
+  gap: 14px;
+}
+
+nav button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+nav a {
+  padding: 8px 22px;
+  background: #fff;
+  color: #7b4c3a;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hero {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #7b4c3a;
+}
+
+.hero-text p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.hero-text button {
+  padding: 12px 28px;
+  font-size: 16px;
+  background: linear-gradient(90deg, #7b4c3a, #a9825a);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-text button:hover {
+  opacity: 0.9;
+}
+
+.slider-container {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  margin: 40px auto 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.hero-images {
+  display: flex;
+  width:100%;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.hero-images img {
+  width: 100%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 32px;
+  color: #7b4c3a;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+.footer {
+  width: 100%;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 17px;
+  background: linear-gradient(90deg, #7b4c3a 0%, #a9825a 100%);
+  color: #fff;
+  margin-top: auto;
+}
